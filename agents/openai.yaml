@@ -1,0 +1,4 @@
+interface:
+  display_name: "Axin 科研出品"
+  short_description: "Evidence-led research production and visual QA"
+  default_prompt: "Use $axin-research-production to design or revise this research output and audit its final rendering."
